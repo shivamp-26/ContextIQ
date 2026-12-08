@@ -1,8 +1,16 @@
+<<<<<<< HEAD
 # Inkling
 
 Ask your documents anything, and get an answer with the exact page it came from.
 
 Inkling is an adaptive RAG app: it reads your uploaded PDFs, and for every question decides
+=======
+# ContextIQ
+
+Ask your documents anything, and get an answer with the exact page it came from.
+
+ContextIQ is an adaptive RAG app: it reads your uploaded PDFs, and for every question decides
+>>>>>>> 0d248504b04b428f7ab3584f869fece7b040548a
 whether to answer from your **documents**, a live **web search**, or its own **general
 knowledge** — then shows you which one it used.
 
